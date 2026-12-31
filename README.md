@@ -1,34 +1,27 @@
 <div align="center">
 
-  <!-- Royal Animated Hero (SVG with pulsing circular Telegram & WhatsApp icons) -->
+  <!-- قمة المثلث: شعار فايبر تك (ينقل إلى موقع الشركة) -->
+  <a href="https://fiber-tech.io/" title="Fiber Tech - فايبر تك">
+    <img src="./assets/fiber-logo.jpg" width="220" alt="Fiber Tech Logo" />
+  </a>
+
+  <br>
+
+  <!-- قاعدة المثلث: البانر النابض لتيليجرام وواتساب -->
   <img src="./assets/royal-hero.svg" width="100%" alt="Ahmed Baddah - Royal Tech Profile" />
 
-  <br><br>
-
-  <!-- Clickable Dark Showcase for Fiber Tech Logo -->
-  <a href="https://fiber-tech.io/" title="Visit Fiber Tech">
-    <img src="https://capsule-render.vercel.app/api?type=rect&color=0:090514,50:2e1065,100:090514&height=14" width="65%" alt="" />
-    <br>
-    <img src="https://fiber-tech.io/assets/img/Logo-full-fiber.png?v=fiber-brand-fix-20261211.1798058922" width="290" alt="Fiber Tech Logo" />
-  </a>
-
-  <br><br>
-
-  <!-- Direct Action Links (No phone number exposed) -->
+  <!-- أزرار الوصول المباشرة (بدون إظهار رقم الهاتف) -->
   <a href="https://fiber-tech.io/">
-    <img src="https://img.shields.io/badge/FIBER%20TECH-1a0b2e?style=for-the-badge&logo=cloudflare&logoColor=c084fc" alt="Fiber Tech" />
+    <img src="https://img.shields.io/badge/FIBER%20TECH-120724?style=for-the-badge&logo=cloudflare&logoColor=d8b4fe" alt="Fiber Tech" />
   </a>
-  &nbsp;
   <a href="https://t.me/Ahmed_Badda_h">
     <img src="https://img.shields.io/badge/TELEGRAM-082f49?style=for-the-badge&logo=telegram&logoColor=38bdf8" alt="Telegram" />
   </a>
-  &nbsp;
   <a href="https://wa.me/967783917730">
     <img src="https://img.shields.io/badge/WHATSAPP-052e16?style=for-the-badge&logo=whatsapp&logoColor=4ade80" alt="WhatsApp" />
   </a>
 
-  <br><br>
-
+  <br>
   <img src="https://komarev.com/ghpvc/?username=AhmedBaddah73&style=for-the-badge&color=6b21a8&label=PROFILE+VIEWS" alt="Profile Views" />
 
 </div>
@@ -38,7 +31,7 @@
 <div align="center">
 
   <img src="https://img.shields.io/badge/%E2%9A%A1%20CORE%20STACK-3b0764?style=for-the-badge&color=3b0764" alt="Core Stack" />
-  <br><br>
+  <br>
 
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
@@ -63,6 +56,7 @@ class Architect extends Engineer {
     "name": "Ahmed Baddah",
     "company": "Fiber Tech (فايبر تك)",
     "domains": {"Flutter", "Web Platforms", "Cloud Services", "MikroTik & RADIUS"},
-    "contact": {"Telegram": "@Ahmed_Badda_h", "WhatsApp": "Direct Link"},
+    "telegram": "@Ahmed_Badda_h",
+    "whatsapp": "Direct Chat Enabled",
   };
 }
