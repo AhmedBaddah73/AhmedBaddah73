@@ -3,9 +3,15 @@
 
   <br><br>
 
-  <a href="https://fiber-tech.io/"><img src="https://img.shields.io/badge/FIBER%20TECH-120724?style=for-the-badge&logo=cloudflare&logoColor=d8b4fe" alt="Fiber Tech" /></a>
-  <a href="https://t.me/Ahmed_Badda_h"><img src="https://img.shields.io/badge/TELEGRAM-082f49?style=for-the-badge&logo=telegram&logoColor=38bdf8" alt="Telegram" /></a>
-  <a href="https://wa.me/967783917730"><img src="https://img.shields.io/badge/WHATSAPP-052e16?style=for-the-badge&logo=whatsapp&logoColor=4ade80" alt="WhatsApp" /></a>
+  <a href="https://fiber-tech.io/" target="_blank" rel="noopener noreferrer" title="فتح موقع فايبر تك في تبويب جديد">
+    <img src="https://img.shields.io/badge/FIBER%20TECH-120724?style=for-the-badge&logo=cloudflare&logoColor=d8b4fe" width="220" alt="Fiber Tech" />
+  </a>
+  <a href="https://t.me/Ahmed_Badda_h" target="_blank" rel="noopener noreferrer" title="التواصل عبر تليجرام">
+    <img src="https://img.shields.io/badge/TELEGRAM-082f49?style=for-the-badge&logo=telegram&logoColor=38bdf8" width="220" alt="Telegram" />
+  </a>
+  <a href="https://wa.me/967783917730?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%A7%D9%84%D9%8A%D9%83%D9%85%20%D9%8A%D8%A8%D8%B4%20%D9%85%D9%87%D9%86%D8%AF%D8%B3%20%D8%A7%D8%AD%D9%85%D8%AF%20%D8%A8%D8%AF%D8%A7%D8%AD" target="_blank" rel="noopener noreferrer" title="التواصل عبر واتساب">
+    <img src="https://img.shields.io/badge/WHATSAPP-052e16?style=for-the-badge&logo=whatsapp&logoColor=4ade80" width="220" alt="WhatsApp" />
+  </a>
   <br><br>
   <img src="https://komarev.com/ghpvc/?username=AhmedBaddah73&style=for-the-badge&color=6b21a8&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
