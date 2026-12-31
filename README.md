@@ -1,60 +1,68 @@
-<div align="center" width="50">
+<div align="center">
 
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" alt="Hello Coders" width="60%" /> <br>
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace" width="40%" /><br>
+  <!-- Royal Animated Hero (SVG with pulsing circular Telegram & WhatsApp icons) -->
+  <img src="./assets/royal-hero.svg" width="100%" alt="Ahmed Baddah - Royal Tech Profile" />
 
-<h1>Hi 👋, I'm Ahmed Baddah (أحمد بداح)</h1>
-<p><strong>Flutter Developer • Web Developer • Cloud Services Owner • MikroTik Network Engineer</strong></p>
+  <br><br>
 
-<details>
-  <summary><strong>Busy coding, scaling cloud &amp; routing packets</strong></summary>
-  <br>
-  <span>Building cross-platform apps, web platforms, cloud infrastructure, and MikroTik/RADIUS networks.</span>
-</details>
+  <!-- Clickable Dark Showcase for Fiber Tech Logo -->
+  <a href="https://fiber-tech.io/" title="Visit Fiber Tech">
+    <img src="https://capsule-render.vercel.app/api?type=rect&color=0:090514,50:2e1065,100:090514&height=14" width="65%" alt="" />
+    <br>
+    <img src="https://fiber-tech.io/assets/img/Logo-full-fiber.png?v=fiber-brand-fix-20261211.1798058922" width="290" alt="Fiber Tech Logo" />
+  </a>
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat&color=orange&label=PROFILE+VIEWS)
-![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FYOUR_GITHUB_USERNAME&count_bg=%2379C83D&title_bg=%23555555&icon=mediafire.svg&icon_color=%23E7E7E7&title=HITS&edge_flat=false)
-[![Telegram](https://img.shields.io/badge/Ahmed_Baddah-grey?style=flat&logo=telegram)](https://t.me/YOUR_TELEGRAM) <br>
+  <br><br>
+
+  <!-- Direct Action Links (No phone number exposed) -->
+  <a href="https://fiber-tech.io/">
+    <img src="https://img.shields.io/badge/FIBER%20TECH-1a0b2e?style=for-the-badge&logo=cloudflare&logoColor=c084fc" alt="Fiber Tech" />
+  </a>
+  &nbsp;
+  <a href="https://t.me/Ahmed_Badda_h">
+    <img src="https://img.shields.io/badge/TELEGRAM-082f49?style=for-the-badge&logo=telegram&logoColor=38bdf8" alt="Telegram" />
+  </a>
+  &nbsp;
+  <a href="https://wa.me/967783917730">
+    <img src="https://img.shields.io/badge/WHATSAPP-052e16?style=for-the-badge&logo=whatsapp&logoColor=4ade80" alt="WhatsApp" />
+  </a>
+
+  <br><br>
+
+  <img src="https://komarev.com/ghpvc/?username=AhmedBaddah73&style=for-the-badge&color=6b21a8&label=PROFILE+VIEWS" alt="Profile Views" />
+
 </div>
 
 <hr />
 
-![tools_I_use](https://img.shields.io/badge/-%F0%9F%9A%80%20Tools%20I%20use-orange)
-![semicolon](https://img.shields.io/badge/-%3A-orange)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-FFD43B?style=flat&logo=python&logoColor=darkgreen)
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=flat&logo=go&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-ffca28?style=flat&logo=firebase&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white)
-![GNU/Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=flat&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=flat&logo=visual-studio-code&logoColor=white)
-![JSON](https://img.shields.io/badge/json-5E5C5C?style=flat&logo=json&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat&logo=markdown&logoColor=white)
-![Bash](https://img.shields.io/badge/GNU%20Bash-4EAA25?style=flat&logo=GNU%20Bash&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=flat&logo=Adobe%20Photoshop&logoColor=black)
+<div align="center">
+
+  <img src="https://img.shields.io/badge/%E2%9A%A1%20CORE%20STACK-3b0764?style=for-the-badge&color=3b0764" alt="Core Stack" />
+  <br><br>
+
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/Web-111827?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/Cloud-1e1b4b?style=for-the-badge&logo=amazonaws&logoColor=c084fc" />
+  <img src="https://img.shields.io/badge/MikroTik-0f172a?style=for-the-badge&logo=linux&logoColor=f59e0b" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+
+</div>
+
+<br>
 
 ```dart
-// tools_I_use organized
+// AhmedBaddah73 — Royal Tech Blueprint
 
-class About extends Engineer {
-  const myProfile = {
-    "Name": "Ahmed Baddah",
-    "Roles": {
-      "Flutter Developer",
-      "Web Developer",
-      "Cloud Services Owner",
-      "MikroTik Network Engineer"
-    },
-    "Languages": { "Dart", "JavaScript", "HTML", "CSS", "Python", "Go" },
-    "Networking": { "MikroTik RouterOS", "RADIUS", "Hotspot", "Routing & NAT" },
-    "CloudAndDB": { "Cloud Hosting", "Firebase", "SQLite", "PostgreSQL" },
-    "Tools": { "Git", "Linux", "VS Code", "Notepad++", "WinBox", "Figma" }
+class Architect extends Engineer {
+  const identity = {
+    "name": "Ahmed Baddah",
+    "company": "Fiber Tech (فايبر تك)",
+    "domains": {"Flutter", "Web Platforms", "Cloud Services", "MikroTik & RADIUS"},
+    "contact": {"Telegram": "@Ahmed_Badda_h", "WhatsApp": "Direct Link"},
   };
 }
