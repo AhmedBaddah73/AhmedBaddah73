@@ -1,44 +1,21 @@
 <div align="center">
-
-  <a href="https://fiber-tech.io/" title="Fiber Tech - فايبر تك">
-    <img src="./assets/fiber-logo.jpg" width="190" alt="Fiber Tech Logo" />
-  </a>
+  <img src="./assets/royal-hero.gif" width="100%" alt="Ahmed Baddah — Fiber Tech, Telegram, and WhatsApp" />
 
   <br><br>
 
-  <a href="https://fiber-tech.io/">
-    <img src="https://img.shields.io/badge/FIBER%20TECH-120724?style=for-the-badge&logo=cloudflare&logoColor=d8b4fe" alt="Fiber Tech" />
-  </a>
-  <a href="https://t.me/Ahmed_Badda_h">
-    <img src="https://img.shields.io/badge/TELEGRAM-082f49?style=for-the-badge&logo=telegram&logoColor=38bdf8" alt="Telegram" />
-  </a>
-  <a href="https://wa.me/967783917730">
-    <img src="https://img.shields.io/badge/WHATSAPP-052e16?style=for-the-badge&logo=whatsapp&logoColor=4ade80" alt="WhatsApp" />
-  </a>
-
+  <a href="https://fiber-tech.io/"><img src="https://img.shields.io/badge/FIBER%20TECH-120724?style=for-the-badge&logo=cloudflare&logoColor=d8b4fe" alt="Fiber Tech" /></a>
+  <a href="https://t.me/Ahmed_Badda_h"><img src="https://img.shields.io/badge/TELEGRAM-082f49?style=for-the-badge&logo=telegram&logoColor=38bdf8" alt="Telegram" /></a>
+  <a href="https://wa.me/967783917730"><img src="https://img.shields.io/badge/WHATSAPP-052e16?style=for-the-badge&logo=whatsapp&logoColor=4ade80" alt="WhatsApp" /></a>
   <br><br>
   <img src="https://komarev.com/ghpvc/?username=AhmedBaddah73&style=for-the-badge&color=6b21a8&label=PROFILE+VIEWS" alt="Profile Views" />
-
 </div>
 
 <hr />
 
 <div align="center">
-
   <img src="https://img.shields.io/badge/%E2%9A%A1%20CORE%20STACK-3b0764?style=for-the-badge&color=3b0764" alt="Core Stack" />
   <br><br>
-
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/Web-111827?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/Cloud-1e1b4b?style=for-the-badge&logo=amazonaws&logoColor=c084fc" />
-  <img src="https://img.shields.io/badge/MikroTik-0f172a?style=for-the-badge&logo=linux&logoColor=f59e0b" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" /> <img src="https://img.shields.io/badge/Web-111827?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" alt="Web" /> <img src="https://img.shields.io/badge/Cloud-1e1b4b?style=for-the-badge&logo=amazonaws&logoColor=c084fc" alt="Cloud" /> <img src="https://img.shields.io/badge/MikroTik-0f172a?style=for-the-badge&logo=linux&logoColor=f59e0b" alt="MikroTik" /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 </div>
 
 <br>
@@ -55,3 +32,4 @@ class Architect extends Engineer {
     "whatsapp": "Direct Chat Enabled",
   };
 }
+```
