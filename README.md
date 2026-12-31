@@ -1,16 +1,11 @@
 <div align="center">
 
-  <!-- قمة المثلث: شعار فايبر تك (ينقل إلى موقع الشركة) -->
   <a href="https://fiber-tech.io/" title="Fiber Tech - فايبر تك">
-    <img src="./assets/fiber-logo.jpg" width="220" alt="Fiber Tech Logo" />
+    <img src="./assets/fiber-logo.jpg" width="190" alt="Fiber Tech Logo" />
   </a>
 
-  <br>
+  <br><br>
 
-  <!-- قاعدة المثلث: البانر النابض لتيليجرام وواتساب -->
-  <img src="./assets/royal-hero.svg" width="100%" alt="Ahmed Baddah - Royal Tech Profile" />
-
-  <!-- أزرار الوصول المباشرة (بدون إظهار رقم الهاتف) -->
   <a href="https://fiber-tech.io/">
     <img src="https://img.shields.io/badge/FIBER%20TECH-120724?style=for-the-badge&logo=cloudflare&logoColor=d8b4fe" alt="Fiber Tech" />
   </a>
@@ -21,7 +16,7 @@
     <img src="https://img.shields.io/badge/WHATSAPP-052e16?style=for-the-badge&logo=whatsapp&logoColor=4ade80" alt="WhatsApp" />
   </a>
 
-  <br>
+  <br><br>
   <img src="https://komarev.com/ghpvc/?username=AhmedBaddah73&style=for-the-badge&color=6b21a8&label=PROFILE+VIEWS" alt="Profile Views" />
 
 </div>
@@ -31,7 +26,7 @@
 <div align="center">
 
   <img src="https://img.shields.io/badge/%E2%9A%A1%20CORE%20STACK-3b0764?style=for-the-badge&color=3b0764" alt="Core Stack" />
-  <br>
+  <br><br>
 
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
