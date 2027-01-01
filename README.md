@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="./assets/royal-hero.gif" width="100%" alt="Ahmed Baddah — Fiber Tech, Telegram, and WhatsApp" />
+  <a href="https://fiber-tech.io/" target="_blank" rel="noopener noreferrer" title="زيارة موقع فايبر تك">
+    <img src="./assets/royal-hero.gif" width="100%" alt="Ahmed Baddah — Fiber Tech, Telegram, and WhatsApp" />
+  </a>
 
   <br><br>
 
